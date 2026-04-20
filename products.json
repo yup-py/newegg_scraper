@@ -1,0 +1,555 @@
+[
+    {
+        "product_name": "ASUS ROG Astral GeForce RTX 5090 32GB GDDR7 OC Edition ROG-ASTRAL-RTX5090-O32G-GAMING DLSS 4.0 PCI Express 5.0 Graphics Card",
+        "price": "$4,499.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-126-751-06.png",
+        "category": "Electronics",
+        "description": "Model #: ROG-ASTRAL-RTX5090-O32G-GAMING"
+    },
+    {
+        "product_name": "NVIDIA GeForce RTX 4090 Founders Edition Graphics Card 24GB GDDR6X - Titanium and Black",
+        "price": "$3,765.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/B1AHS221107073TMR4E.jpg",
+        "category": "Electronics",
+        "description": "Model #: 900-1G136-2530-000"
+    },
+    {
+        "product_name": "ASUS TUF Gaming GeForce RTX 4090 Gaming Graphics Card (PCIe 4.0, 24GB GDDR6X, HDMI 2.1a, DisplayPort 1.4a) TUF-RTX4090-24G-GAMING",
+        "price": "$3,745.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-126-596-V01.jpg",
+        "category": "Electronics",
+        "description": "Model #: TUF-RTX4090-24G-GAMING"
+    },
+    {
+        "product_name": "GIGABYTE Gaming GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 x16 ATX Video Card GV-N4090GAMING OC-24GD",
+        "price": "$3,399.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-932-550-23.jpg",
+        "category": "Electronics",
+        "description": "Model #: GV-N4090GAMING OC-24GD"
+    },
+    {
+        "product_name": "MSI Suprim GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 Graphics Card RTX 4090 SUPRIM LIQUID X 24G",
+        "price": "$3,799.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-137-759-34.png",
+        "category": "Electronics",
+        "description": "Model #: RTX 4090 SUPRIM LIQUID X 24G"
+    },
+    {
+        "product_name": "GIGABYTE GAMING GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 ATX Video Card   GeForce RTX 4090 GAMING OC 24G (rev. 1.0/1.1)",
+        "price": "$3,495.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/BP4YS23102506YUEC33.jpg",
+        "category": "Electronics",
+        "description": "Model #: RTX-4090-WINDFORCE"
+    },
+    {
+        "product_name": "ASUS TUF Gaming GeForce RTX 4090 24GB OC Edition Gaming Graphics Card (DLSS 3, PCIe 4.0, 24GB GDDR6X, HDMI 2.1a, DisplayPort 1.4a, TUF-RTX4090-O24G-GAMING)",
+        "price": "$3,745.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/ABMTD23050400QXPL96.jpg",
+        "category": "Electronics",
+        "description": "Model #: TUF-RTX4090-O24G"
+    },
+    {
+        "product_name": "Andromeda Insights V3 Ultra 50 - RTX 5080 16GB GDDR7 | Ryzen 7 9800X3D 4.7 GHz (5.2 GHz Turbo Boost) | 32GB DDR5 6000MHz | 2TB Gen4 SSD | 850W Gold PSU | ARGB Fans | Wi-Fi + BT | Win 11",
+        "price": "$2,899.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/BWCHS2510241EY91LBA.jpg",
+        "category": "Electronics",
+        "description": "Model #: V3-RTX5080-9800X3D-2TB-32GB-850W-BLK"
+    },
+    {
+        "product_name": "ASUS ROG Strix GeForce RTX 4090 OC Edition Gaming Graphics Card (PCIe 4.0, 24GB GDDR6X, HDMI 2.1a, DisplayPort 1.4a) ROG-STRIX-RTX4090-O24G-GAMING",
+        "price": "$3,775.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/BP4YS25051803AMT33A.jpg",
+        "category": "Electronics",
+        "description": "Model #: ROG-STRIX-RTX4090-O24G-GAMING OC"
+    },
+    {
+        "product_name": "MSI Gaming (MSI) GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 Video Card RTX 4090 GAMING X TRIO 24G",
+        "price": "$3,745.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/AYTVS2211170ECZDYDB.jpg",
+        "category": "Electronics",
+        "description": "Model #: MSI RTX 4090 GAMING X TRIO 24G"
+    },
+    {
+        "product_name": "Skytech Gaming O11 Vision Gaming PC, AMD Ryzen 7 9800X3D 4.7GHz, NVIDIA RTX 5080 16GB, X870 Board, 2TB Gen4 NVMe SSD, 32GB DDR5 RAM 6000, 850W GOLD ATX 3 PSU, 360 ARGB AIO , Wi-Fi, Win 11, Desktop",
+        "price": "$2,999.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/A1HJS2602230H4PVF2E.jpg",
+        "category": "Electronics",
+        "description": "Model #: ST-O11V-2568-W-AL"
+    },
+    {
+        "product_name": "ASUS ROG Strix GeForce RTX 4090 White Edition Gaming Graphics Card (PCIe 4.0, 24GB GDDR6X, HDMI 2.1a, DisplayPort 1.4a) ROG-STRIX-RTX4090-24G-WHITE",
+        "price": "$3,795.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/BP4YS25052104CUP144.jpg",
+        "category": "Electronics",
+        "description": "Model #: ASUS ROG-STRIX-RTX4090-24G-WHITE 4090"
+    },
+    {
+        "product_name": "Skytech Gaming King 95 Gaming PC, AMD Ryzen 7 9800X3D 4.7GHz, NVIDIA RTX 5080 16GB VRAM, 1TB Gen4 NVMe SSD, 32GB DDR5 RAM 6000, 850W GOLD ATX 3 PSU, 360 ARGB AIO , Wi-Fi, Win 11, Desktop",
+        "price": "$2,799.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/A1HJS2602130FU6RX27.jpg",
+        "category": "Electronics",
+        "description": "Model #: ST-KING95-2785-W-AL"
+    },
+    {
+        "product_name": "ASUS ROG Strix GeForce RTX 4090 Gaming Graphics Card (PCIe 4.0, 24GB GDDR6X, HDMI 2.1a, DisplayPort 1.4a) ROG-STRIX-RTX4090-24G-GAMING",
+        "price": "$3,775.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/BP4YS2504300X2XMW3A.jpg",
+        "category": "Electronics",
+        "description": "Model #: ASUS ROG-STRIX-RTX4090-24G-GAMING"
+    },
+    {
+        "product_name": "Skytech Gaming Azure 3 Plus Desktop PC, Ryzen 7 9800X3D 4.7 GHz (5.2 GHz), NVIDIA RTX 5080 16GB, 1TB Gen4 NVMe SSD, 32GB DDR5 RAM 6000 RGB, 850W GOLD ATX 3 PSU, 360mm ARGB AIO , Wi-Fi, Win 11",
+        "price": "$2,699.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/A1HJS2602230HX57448.jpg",
+        "category": "Electronics",
+        "description": "Model #: ST-AZURE3PLUS-2304-B-AL"
+    },
+    {
+        "product_name": "ASUS ROG Strix GeForce RTX 4090 White OC Edition Gaming Graphics Card (PCIe 4.0, 24GB GDDR6X, HDMI 2.1a, DisplayPort 1.4a) ROG-STRIX-RTX4090-O24G-WHITE",
+        "price": "$3,643.20\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/BP4YS25041202556G82.jpg",
+        "category": "Electronics",
+        "description": "Model #: ASUS ROG-STRIX-RTX4090-O24G-WHITE OC"
+    },
+    {
+        "product_name": "MSI Ventus GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 Graphics Card RTX 4090 VENTUS 3X E 24G OC",
+        "price": "$3,745.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-137-842-04.jpg",
+        "category": "Electronics",
+        "description": "Model #: RTX 4090 VENTUS 3X E 24G OC"
+    },
+    {
+        "product_name": "AVGPC Max Gaming PC - Intel\u00ae Core i3 10105F, GeForce RTX 3050 GPU, 16GB DDR4 RAM, 1TB M.2 NVMe SSD, Windows 11, WiFi/AC  i3-10105F / RTX 3050",
+        "price": "$709.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/B5FPS2401020CVFHJ6B.jpg",
+        "category": "Electronics",
+        "description": "Model #: AV-MAX-3050-105F"
+    },
+    {
+        "product_name": "GIGABYTE AERO GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 x16 ATX Video Card GV-N4090AERO OC-24GD",
+        "price": "$3,395.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/BP4YS23082905OBQH73.jpg",
+        "category": "Electronics",
+        "description": "Model #: GV N4090AERO OC 24GD"
+    },
+    {
+        "product_name": "ASUS TUF Gaming GeForce RTX 4090 OG OC Edition Gaming Graphics Card (PCIe 4.0, 24GB GDDR6X, DLSS 3, HDMI 2.1, DisplayPort 1.4a) TUF-RTX4090-O24G-OG-GAMING",
+        "price": "$3,745.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/BP4YS2504300WR04Z7E.jpg",
+        "category": "Electronics",
+        "description": "Model #: TUF-RTX4090-O24G-OG-GAMING OC"
+    },
+    {
+        "product_name": "PNY GeForce RTX 4090 24GB VERTO Triple Fan DLSS 3 VCG409024TFXPB1",
+        "price": "$3,695.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-133-849-24.jpg",
+        "category": "Electronics",
+        "description": "Model #: VCG409024TFXPB1"
+    },
+    {
+        "product_name": "GIGABYTE AORUS GeForce RTX 4090 MASTER 24GB GDDR6X PCI Express 4.0 x16 ATX Video Card GV-N4090AORUS M-24GD",
+        "price": "$3,695.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/BDCAS2211090KVET7D8.jpg",
+        "category": "Electronics",
+        "description": "Model #: GV-N308TAORUS M-12GD"
+    },
+    {
+        "product_name": "NVidia GeForce RTX 4090 Founders Edition 24GB GDDR6X Geforce RTX 4090 FE Video Graphic Card GPU",
+        "price": "$3,799.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/BDCAS22103108TBI17A.jpg",
+        "category": "Electronics",
+        "description": "Model #: RTX 4090 Founders Edition 24GB"
+    },
+    {
+        "product_name": "MSI NVIDIA GeForce RTX 4090 Suprim X 24GB GDDR6X Graphics Card",
+        "price": "$3,679.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/A4YUD2301160A0QUB43.jpg",
+        "category": "Electronics",
+        "description": "Model #: GEFORCE RTX 4090 SUPRIM X 24G"
+    },
+    {
+        "product_name": "CLX HORUS Gaming Desktop - Intel Core i9 14900KF 3.2GHz 24-Core Processor, 64GB DDR5 Memory, GeForce RTX 4090 24GB GDDR6X Graphics, 2TB NVMe M.2 SSD, 6TB HDD, WiFi, Win 11 Home 64-bit",
+        "price": "$5,049.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/ABFSD23101211909GCC.jpg",
+        "category": "Electronics",
+        "description": "Model #: TGMHORRTZ3A04WM"
+    },
+    {
+        "product_name": "GIGABYTE AORUS GeForce RTX 4090 XTREME WATERFORCE 24GB GDDR6X PCI Express 4.0 ATX Video Card GV-N4090AORUSX W-24GD",
+        "price": "$3,745.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/BDCAS2211090JPXTH7E.jpg",
+        "category": "Electronics",
+        "description": "Model #: GV-N3090AORUS X-24GD"
+    },
+    {
+        "product_name": "MSI Suprim GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 Video Card RTX 4090 SUPRIM LIQUID X 24G",
+        "price": "$3,799.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/BP4YS2308310ERCFVE0.jpg",
+        "category": "Electronics",
+        "description": "Model #: RTX 4090 SUPRIM LIQUID OC"
+    },
+    {
+        "product_name": "GIGABYTE WINDFORCE GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 ATX Video Card GV-N4090WF3-24GD",
+        "price": "$3,745.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/BDCAS22102505ZA46F7.jpg",
+        "category": "Electronics",
+        "description": "Model #: RTX 4090 WINDFORCE"
+    },
+    {
+        "product_name": "ZOTAC GAMING GeForce RTX 4090 Trinity OC DLSS 3 24GB GDDR6X 384-bit 21 Gbps PCIE 4.0 Gaming Graphics Card, IceStorm 3.0 Advanced Cooling, SPECTRA 2.0 RGB Lighting, ZT-D40900J-10P",
+        "price": "$3,499.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-500-540-17.jpg",
+        "category": "Electronics",
+        "description": "Model #: ZT-D40900J-10P"
+    },
+    {
+        "product_name": "Asus ROG Strix RTX 4090 OC Edition 24GB GDDR6X PCI Express 4.0 384bit 7680x4320",
+        "price": "$3,795.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/AHEBS2412020VDACXAB.jpg",
+        "category": "Electronics",
+        "description": "Model #: ROG Strix RTX 4090 OC"
+    },
+    {
+        "product_name": "ZOTAC AMP Extreme AIRO GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 Video Card ZT-D40900B-10P",
+        "price": "$3,745.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/A4RES2211170F7UU29E.jpg",
+        "category": "Electronics",
+        "description": "Model #: 4090 AMP EXTREME AIRO"
+    },
+    {
+        "product_name": "ASUS ROG NVIDIA GeForce RTX 4090 OC Edition Video Card (PCIe 4.0, 24GB GDDR6X, HDMI 2.1, DisplayPort 1.4a, GPU Tweak) ROG-STRIX-RTX4090-O24G-GAMING",
+        "price": "$3,775.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/AYTVS2211140I2XD689.jpg",
+        "category": "Electronics",
+        "description": "Model #: ASUS ROG-STRIX-RTX4090-O24G-GAMING"
+    },
+    {
+        "product_name": "ZOTAC SOLID OC GeForce RTX 5090 32GB 512-Bit GDDR7 PCI Express 5.0 x16 DLSS 4.0 Video Card ZT-B50900J-10P",
+        "price": "COMING SOON",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-500-598-02.jpg",
+        "category": "Electronics",
+        "description": "Model #: ZT-B50900J-10P"
+    },
+    {
+        "product_name": "PNY Gaming VERTO OC XLR8 NVIDIA GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 EPIC-X RGB Triple Fan Video Card",
+        "price": "$3,645.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/BDCAS23010704TA2ZB5.jpg",
+        "category": "Electronics",
+        "description": "Model #: XLR8 GeForce RTX4090 24GB OC DDR6X VERTO"
+    },
+    {
+        "product_name": "ZOTAC GAMING GeForce RTX 4090 Trinity 24GB GDDR6X 384-bit 21 Gbps PCIE 4.0 Gaming Graphics Card, IceStorm 3.0 Advanced Cooling, SPECTRA 2.0 RGB Lighting, ZT-D40900D-10P",
+        "price": "$3,745.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/BDCAS22102507QY6XB7.jpg",
+        "category": "Electronics",
+        "description": "Model #: RTX 4090 Trinity 24GB"
+    },
+    {
+        "product_name": "MSI GeForce RTX 4090 GAMING SLIM 24G Video Card",
+        "price": "$3,745.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/BG5RS24021511K2R06F.jpg",
+        "category": "Electronics",
+        "description": "Model #: RTX 4090 GAMING SLIM 24G"
+    },
+    {
+        "product_name": "Skytech O11 Vision Gaming PC Desktop, Ryzen 7 7800X3D 4.2 GHz (5GHz Turbo), NVIDIA RTX 5070 Ti 16GB GDDR7, 1TB Gen4 SSD, 32GB DDR5 RAM 6000 RGB, 850W GOLD ATX 3.0 PSU, 360mm ARGB AIO , Wi-Fi, Win 11",
+        "price": "$2,149.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/A1HJS2501230IVFFQ7B.jpg",
+        "category": "Electronics",
+        "description": "Model #: ST-O11V-1600-W-AL"
+    },
+    {
+        "product_name": "AVGPC FrostFire Creator Gaming PC AMD Ryzen 9 9900X3D, NVIDIA GeForce RTX 5080, 2TB nVME, 64GB RAM DDR5, 360mm Liquid Cooling, Win 11 Pro, White",
+        "price": "$3,899.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/B5FPS2504051EL03Q3C.jpg",
+        "category": "Electronics",
+        "description": "Model #: AV-Frostfire-5080-R9"
+    },
+    {
+        "product_name": "Velztorm Praetix Gaming Desktop PC (GeForce RTX 5080 16GB GDDR7 (beats 4090), Intel i9-14900K upto 6.0GHz, 32GB DDR5, 2TB PCIe NVMe SSD, 6 RGB Fans, 360mm AIO, 1000W PSU, WiFi 6, Win 11 Home)",
+        "price": "$3,583.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/V0F3D2302060F9HL120.jpg",
+        "category": "Electronics",
+        "description": "Model #: VELZ0076-ME2256932"
+    },
+    {
+        "product_name": "Refurbished NVIDIA RTX 4090 24GB Founders Edition GDDR6 4090 FE Video Graphics Card",
+        "price": "$3,389.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/ADFRD2411141846L080.jpg",
+        "category": "Electronics",
+        "description": "Model #: 4090 FE"
+    },
+    {
+        "product_name": "AVGPC Blizzard Series Gaming PC - Intel i7 12700KF 3.6GHz, NVIDIA GeForce RTX 5060, 32GB DDR4 RAM, 1TB NVME M.2 SSD, 360mm Liquid Cooler, ARGB Fans, Wifi/AC, TD500 Mesh White Case, Windows 11",
+        "price": "$1,359.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/B5FPS2505110FO9585D.jpg",
+        "category": "Electronics",
+        "description": "Model #: AV-Blizzard-5060"
+    },
+    {
+        "product_name": "AVGPC Whirlwind Gaming PC, Intel i7 14700KF, Nvidia RTX 5080, 32GB 6000MHz DDR5, 2TB NVME M.2 SSD, 360MM AIO Liquid Cooling; WiFi/AC,  Tempered Glass Case, Windows 11 Home Black",
+        "price": "$2,799.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/B5FPS2505090H0TOWA3.jpg",
+        "category": "Electronics",
+        "description": "Model #: AV-WW-5080-147KF-B"
+    },
+    {
+        "product_name": "Refurbished ASUS ROG Strix GeForce RTX 4090 24GB GDDR6X OC EVA-02 Edition Graphics Card",
+        "price": "$3,999.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/ADFRD24100406FX4052.jpg",
+        "category": "Electronics",
+        "description": "Model #: ROG-STRIX-RTX4090-O24G-EVA-02-EDITION"
+    },
+    {
+        "product_name": "PRC PolarBot1 Custom Gaming Desktop PC Intel Core i7-12700K 3.6GHz 12-Core 16GB DDR4 1TB NVMe M.2 SSD 1TB SSD (2) GeForce RTX 4090 24GB GDDR6X Wi-Fi BT 280mm ARGB AIO Liquid Cooling Windows 11 Home",
+        "price": "$4,199.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/A6ABS24081917T68K89.jpg",
+        "category": "Electronics",
+        "description": "Model #: NE.PRC.PolarBot1.i7.16.RTX4090.W11H"
+    },
+    {
+        "product_name": "PRC WorldWarX Custom Gaming Desktop PC Intel Core i7-12700K 3.6GHz 12-Core 16GB DDR4 1TB NVMe 1TB SSD (2) GeForce RTX 4090 24GB GDDR6X Wi-Fi BT 280mm ARGB AIO Liquid Cooling Windows 11 Home",
+        "price": "$4,699.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/A6ABS24082717WOHS6B.jpg",
+        "category": "Electronics",
+        "description": "Model #: NE.PRC.WWX.i7.16.RTX4090.W11H"
+    },
+    {
+        "product_name": "PRC Creator/Streamer/Gamer Desktop PC 13th Gen. Intel Core i9-13900K 3.0GHz 24-Cores 32GB DDR5-6000 NVIDIA GeForce RTX 4090 24GB GDDR6X 2TB NVMe M.2 SSD Wi-Fi Windows 11 Home",
+        "price": "$5,199.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/A6ABS2302081D6AGP30.jpg",
+        "category": "Electronics",
+        "description": "Model #: NE.PRC-CSG004"
+    },
+    {
+        "product_name": "Refurbished ASUS GeForce RTX 4090 ROG STRIX OC 24GB GDDR6X ROG-STRIX-RTX4090-O24G-GAMING Video Graphic Card GPU",
+        "price": "$3,199.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/ADFRD230616146CFVED.jpg",
+        "category": "Electronics",
+        "description": "Model #: ROG-4090-O24G-GAM-R"
+    },
+    {
+        "product_name": "AVGPC Max Series Gaming PC - AMD Ryzen 7 5700X 4.6 GHz, GeForce RTX 5060 Ti GPU , 32GB RAM, 1TB M.2 NVMe SSD, AIO CPU Liquid Cooler, ARGB Fans, Wifi/AC, MAX ATX Case, Windows 11 Black",
+        "price": "$1,249.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/B5FPS25051204EG8U2E.jpg",
+        "category": "Electronics",
+        "description": "Model #: AV-MAX-57X-5060TI-32-B"
+    },
+    {
+        "product_name": "AVGPC Max Gaming PC - AMD RYZEN 5 5600X 6-Core, Nvidia GeForce RTX 5060 8G VRAM, 16GB RAM, 1TB M.2 NVMe SSD, AIO Heat-pipes Cooler Windows 11 Black",
+        "price": "$999.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/B5FPS2311181AIKHX6B.jpg",
+        "category": "Electronics",
+        "description": "Model #: AV-MAX-56X-5060-16-B"
+    },
+    {
+        "product_name": "PRC ComeGetSum Special Edition Custom Gaming PC Intel Core i9-13900K 3.0GHz 16GB DDR5 1TB M.2 PCIe NVMe SSD NVIDIA GeForce RTX 4090 24GB GDDR6X Wi-Fi BT W11 Home",
+        "price": "$4,999.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/A6ABS2501310VXS42D0.jpg",
+        "category": "Electronics",
+        "description": "Model #: NE.PRC.CGS.i9.16.1TB.RTX4090"
+    },
+    {
+        "product_name": "PRC ShadowGlass Custom Gaming Desktop PC Intel Core i7-12700K 3.6GHz 12-Core 16GB DDR4 1TB NVMe 4TB SSD GeForce RTX 4090 24GB GDDR6X Wi-Fi BT 360mm ARGB AIO Liquid Cooling Windows 11 Home",
+        "price": "$4,699.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/A6ABS25021711UQR428.jpg",
+        "category": "Electronics",
+        "description": "Model #: NE.PRC.ShadGlas.i7.16.RTX4090.W11H"
+    },
+    {
+        "product_name": "AVGPC Hellfire Gaming PC AMD Ryzen 7 7800X3D; GeForce RTX 5060 TI 16GB VRAM; 32GB DDR RAM; 1 TB NVME M.2 SSD; 360mm AIO Liquid Cooler; ARGB Fans; WiFi/AC ; Dual Chamber Case; Windows 11 Home",
+        "price": "$1,899.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/B5FPS2511071C6Y5683.jpg",
+        "category": "Electronics",
+        "description": "Model #: AV-Hellfire-R7-5060ti16-B"
+    },
+    {
+        "product_name": "ABS Cyclone Aqua Gaming PC - Windows 11 - Intel Core i7-14700F - GeForce RTX 5060 Ti - DLSS 4 - AI-Powered Performance - 32GB DDR5 6400MHz - 1TB M.2 SSD",
+        "price": "$1,399.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/83-360-953-09.jpg",
+        "category": "Electronics",
+        "description": "Model #: CA14700F5060TI5"
+    },
+    {
+        "product_name": "Open Box MSI Raider 18 HX Gaming Laptops Intel Core i9-14900HX NVIDIA GeForce RTX 4090 32GB Memory 1TB NVMe SSD Windows 11 Home A14VIG-459US",
+        "price": "$2,199.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/34-156-748-03.png",
+        "category": "Electronics",
+        "description": "Model #: Raider 18 HX A14VIG-459US"
+    },
+    {
+        "product_name": "[2024]  ASUS ROG Zephyrus G16 GU605MY [Gray] 16\" WQXGA 240Hz, 3.8 GHz Ultra 9-185H, RTX 4090, 32 GB LPDDR5X RAM, 2 TB PCIe SSD, Windows 11 Home",
+        "price": "$3,499.00\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/AFXND240214060NAO25.jpg",
+        "category": "Electronics",
+        "description": "Model #: GU605MY-G16.U94090-HID1"
+    },
+    {
+        "product_name": "Refurbished Zotac GeForce RTX 4090 Trinity OC 24GB GDDR6X ZT-D40900J-10P Video Graphic Card GPU",
+        "price": "$3,099.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/ADFRD24012701F9K655.jpg",
+        "category": "Electronics",
+        "description": "Model #: ZT-D40900J-10P-R"
+    },
+    {
+        "product_name": "Refurbished MSI Geforce RTX 4090 GDDR6X 4090 Gaming X Slim 24G Video Graphics Card",
+        "price": "$2,999.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/ADFRD24101817WC312D.jpg",
+        "category": "Electronics",
+        "description": "Model #: 4090 GAMING X SLIM 24G"
+    },
+    {
+        "product_name": "Skytech Gaming Azure 3 Gaming PC, Intel i7 14700F 2.1GHz, NVIDIA RTX 5060, 1TB NVMe SSD, 32GB DDR5 RAM 6000, 850W GOLD ATX 3 PSU, 360 ARGB AIO , Wi-Fi, Win 11, Desktop",
+        "price": "$1,399.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/A1HJS26021308P6EKD0.jpg",
+        "category": "Electronics",
+        "description": "Model #: ST-AZURE3-2837-W-AL"
+    },
+    {
+        "product_name": "Skytech Gaming Prism 4 Gaming PC, AMD Ryzen 7 9800X3D 4.7GHz, NVIDIA RTX 5080 16GB VRAM, 1TB Gen4 NVMe SSD, 32GB DDR5 RAM 6000, 850W GOLD ATX 3 PSU, 360 ARGB AIO , Wi-Fi, Win 11, Desktop",
+        "price": "$2,699.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/A1HJS2602230ICOH16A.jpg",
+        "category": "Electronics",
+        "description": "Model #: ST-PRISM4-2788-B-AL"
+    },
+    {
+        "product_name": "Skytech Gaming King 95 Gaming PC, AMD Ryzen 7 7700X 4.5GHz, NVIDIA RTX 5070 12GB VRAM, 1TB NVMe SSD, 32GB DDR5 RAM 5600, 750W GOLD PSU, 360 ARGB AIO , Wi-Fi, Win 11, Desktop",
+        "price": "$1,799.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/A1HJS2602130J0UUP9C.jpg",
+        "category": "Electronics",
+        "description": "Model #: ST-KING95-2705-W-AL"
+    },
+    {
+        "product_name": "Skytech Gaming O11 Vision Gaming PC, AMD Ryzen 7 9800X3D 4.7GHz, NVIDIA RTX 5080 16GB VRAM, 1TB Gen4 NVMe SSD, 32GB DDR5 RAM 6000, 850W GOLD ATX 3 PSU, 360 ARGB AIO , Wi-Fi, Win 11, Desktop",
+        "price": "$2,699.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/A1HJS2602230IC2WQFE.jpg",
+        "category": "Electronics",
+        "description": "Model #: ST-O11V-2786-B-AL"
+    },
+    {
+        "product_name": "Refurbished GIGABYTE Gaming GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 x16 ATX Video Card GV-N4090GAMING OC-24GD",
+        "price": "$2,099.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-932-550-23.jpg",
+        "category": "Electronics",
+        "description": "Model #: GV-N4090GAMING OC-24GD"
+    },
+    {
+        "product_name": "Refurbished ZOTAC GAMING GeForce RTX 4090 Trinity OC DLSS 3 24GB GDDR6X 384-bit 21 Gbps PCIE 4.0 Gaming Graphics Card, IceStorm 3.0 Advanced Cooling, SPECTRA 2.0 RGB Lighting, ZT-D40900J-10P",
+        "price": "$2,099.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-500-540-17.jpg",
+        "category": "Electronics",
+        "description": "Model #: ZT-D40900J-10P"
+    },
+    {
+        "product_name": "Refurbished ZOTAC GAMING GeForce RTX 4090 AMP Extreme AIRO DLSS 3 24GB GDDR6X 384-bit 21 Gbps PCIE 4.0 Gaming Graphics Card, IceStorm 3.0 Advanced Cooling, SPECTRA 2.0 RGB Lighting, ZT-D40900B-10P",
+        "price": "$2,099.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-500-538-16.jpg",
+        "category": "Electronics",
+        "description": "Model #: ZT-D40900B-10P"
+    },
+    {
+        "product_name": "Refurbished NVIDIA GeForce RTX 4090 Founders Edition Graphics Card 24GB GDDR6X - Titanium and Black",
+        "price": "$2,099.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/B1AHS221107073TMR4E.jpg",
+        "category": "Electronics",
+        "description": "Model #: 900-1G136-2530-000"
+    },
+    {
+        "product_name": "Refurbished ASUS GeForce RTX 4090 White OC 24GB GDDR6X ROG-STRIX-RTX4090-O24G-WHITE Video Graphics Card GPU",
+        "price": "$2,999.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/ADFRD2406141AKMKO56.jpg",
+        "category": "Electronics",
+        "description": "Model #: ROG-4090-O24G-WHITE-R"
+    },
+    {
+        "product_name": "Refurbished GIGABYTE GeForce RTX 4090 WINDFORCE V2 24G Graphics Card, 3x WINDFORCE Fans, 24GB 384-bit GDDR6X, GV-N4090WF3V2-24GD Video Card",
+        "price": "$2,399.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-932-632-23.jpg",
+        "category": "Electronics",
+        "description": "Model #: GV-N4090WF3V2-24GD"
+    },
+    {
+        "product_name": "Refurbished MSI Gaming GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 Video Card RTX 4090 GAMING X TRIO 24G",
+        "price": "$2,099.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-137-761-34.png",
+        "category": "Electronics",
+        "description": "Model #: RTX 4090 GAMING X TRIO 24G"
+    },
+    {
+        "product_name": "Refurbished MSI Suprim GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 Graphics Card RTX 4090 SUPRIM LIQUID X 24G",
+        "price": "$2,199.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-137-759-34.png",
+        "category": "Electronics",
+        "description": "Model #: RTX 4090 SUPRIM LIQUID X 24G"
+    },
+    {
+        "product_name": "Refurbished GIGABYTE AERO GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 x16 ATX Graphics Card GV-N4090AERO OC-24GD",
+        "price": "$2,099.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-932-601-02.jpg",
+        "category": "Electronics",
+        "description": "Model #: GV-N4090AERO OC-24GD"
+    },
+    {
+        "product_name": "Refurbished PNY GeForce RTX 4090 24GB VERTO Triple Fan DLSS 3 VCG409024TFXPB1",
+        "price": "$2,099.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-133-849-24.jpg",
+        "category": "Electronics",
+        "description": "Model #: VCG409024TFXPB1"
+    },
+    {
+        "product_name": "Refurbished MSI Gaming GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 x16 ATX Graphics Card RTX 4090 GAMING X SLIM 24G",
+        "price": "$2,099.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-137-834-01.png",
+        "category": "Electronics",
+        "description": "Model #: RTX 4090 GAMING X SLIM 24G"
+    },
+    {
+        "product_name": "Refurbished MSI Suprim GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 Graphics Card RTX 4090 SUPRIM X 24G",
+        "price": "$2,399.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-137-760-16.png",
+        "category": "Electronics",
+        "description": "Model #: RTX 4090 SUPRIM X 24G"
+    },
+    {
+        "product_name": "Refurbished ASUS ROG NVIDIA GeForce RTX 4090 OC Edition Video Card (PCIe 4.0, 24GB GDDR6X, HDMI 2.1, DisplayPort 1.4a, GPU Tweak) ROG-STRIX-RTX4090-O24G-GAMING",
+        "price": "$2,099.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/AYTVS2211140I2XD689.jpg",
+        "category": "Electronics",
+        "description": "Model #: ASUS ROG-STRIX-RTX4090-O24G-GAMING"
+    },
+    {
+        "product_name": "Refurbished ASUS TUF Gaming GeForce RTX 4090 OG OC Edition Gaming Graphics Card (PCIe 4.0, 24GB GDDR6X, DLSS 3, HDMI 2.1, DisplayPort 1.4a) TUF-RTX4090-O24G-OG-GAMING",
+        "price": "$2,399.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-126-658-01.jpg",
+        "category": "Electronics",
+        "description": "Model #: TUF-RTX4090-O24G-OG-GAMING"
+    },
+    {
+        "product_name": "Refurbished MSI Gaming (MSI) GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 Video Card RTX 4090 GAMING X TRIO 24G",
+        "price": "$2,399.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/AYTVS2211170ECYNG64.jpg",
+        "category": "Electronics",
+        "description": "Model #: MSI RTX 4090 GAMING X TRIO 24G"
+    },
+    {
+        "product_name": "Refurbished MSI Gaming (MSI) GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 Video Card RTX 4090 GAMING TRIO 24G",
+        "price": "$2,399.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/AYTVS2211140IK4EQ49.jpg",
+        "category": "Electronics",
+        "description": "Model #: MSI RTX 4090 GAMING TRIO 24G"
+    },
+    {
+        "product_name": "Refurbished ASUS TUF Gaming GeForce RTX 4090 Gaming Graphics Card (PCIe 4.0, 24GB GDDR6X, HDMI 2.1a, DisplayPort 1.4a) TUF-RTX4090-24G-GAMING",
+        "price": "$1,699.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-126-596-V01.jpg",
+        "category": "Electronics",
+        "description": "Model #: TUF-RTX4090-24G-GAMING"
+    },
+    {
+        "product_name": "Refurbished MSI Suprim GeForce RTX 4090 24GB GDDR6X PCI Express 4.0 Graphics Card RTX 4090 SUPRIM LIQUID 24G",
+        "price": "$2,099.99\u00a0\u2013",
+        "image_url": "https://c1.neweggimages.com/productimage/nb300/14-137-779-01.jpg",
+        "category": "Electronics",
+        "description": "Model #: RTX 4090 SUPRIM LIQUID 24G"
+    }
+]
